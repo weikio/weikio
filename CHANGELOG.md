@@ -4,6 +4,7 @@ The first Weik.io installation went into production in January 2018, four years 
 
 | Release | Published | Highlights | Notes |
 |---|---|---|---|
+| 2026.2.5 | 2 December 2026 | A certificate revocation list that the hub serves, and changes to how API keys and passwords work. | [Release notes](https://weik.io/releases/2026.2.5) |
 | 2026.2.4 | 17 November 2026 | Backups on a hub of several servers that list the agent credentials that no longer work on any of its servers, and a limit on how much memory incoming telemetry can use on each hub server. | [Release notes](https://weik.io/releases/2026.2.4) |
 | 2026.2.3 | 9 November 2026 | API keys that can have all of their owner's access, and .NET 10.0.14 in every image, which fixes a high-severity advisory. | [Release notes](https://weik.io/releases/2026.2.3) |
 | 2026.2.2 | 1 November 2026 | Agents on Windows Server with a signed installer, run records for every schedule, telemetry retention and build memory as installation settings, CloudEvents on every channel with a sink, and a rollback that says what it erases before it moves anything. | [Release notes](https://weik.io/releases/2026.2.2) |
