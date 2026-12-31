@@ -4,6 +4,7 @@ The first Weik.io installation went into production in January 2018, four years 
 
 | Release | Published | Highlights | Notes |
 |---|---|---|---|
+| 2026.2.8 | 31 December 2026 | An apply that would replace an integration of another kind under the same name is now refused. YamlDotNet 18.1.2 fixes the high-severity vulnerability GHSA-r5w3-c3gf-w53h. | [Release notes](https://weik.io/releases/2026.2.8) |
 | 2026.2.7 | 14 December 2026 | A transfer that would use one remote for both its source and its destination is now refused. Microsoft.Bcl.Cryptography 10.0.16 fixes the high-severity vulnerability GHSA-jhxf-6qff-p2jg. | [Release notes](https://weik.io/releases/2026.2.7) |
 | 2026.2.6 | 8 December 2026 | Windows agents that can run a gateway, as Linux agents can. | [Release notes](https://weik.io/releases/2026.2.6) |
 | 2026.2.5 | 2 December 2026 | A certificate revocation list that the hub serves, and changes to how API keys and passwords work. | [Release notes](https://weik.io/releases/2026.2.5) |
